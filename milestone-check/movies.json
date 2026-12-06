@@ -1,35 +1,3 @@
-{
-  "movies": [
-    {
-      "title": "Midnight Circuit",
-      "genre": "Sci-Fi",
-      "year": 2021,
-      "poster": "movie-posters/midnight-circuit.jpg",
-      "description": "A courier races through a neon megacity to deliver a memory that could topple a regime.",
-      "cast": [
-        "Lena Cross",
-        "Ravi Malik"
-      ]
-    },
-    {
-      "title": "The Last Harbor",
-      "genre": "Drama",
-      "year": 2019,
-      "poster": "movie-posters/the-last-harbor.jpg",
-      "description": "A retired captain and his estranged daughter restore an old fishing boat over one summer.",
-      "cast": [
-        "Tom Reyes",
-        "Ingrid Vale"
-      ]
-    },
-    {
-      "title": "Neon Divide",
-      "genre": "Action",
-      "year": 2022,
-      "poster": "movie-posters/neon-divide.jpg",
-      "description": "Two rival street racers must team up to survive a city-wide blackout.",
-      "cast": [
-        "Kai Brooks",
         "Mara Sol"
       ]
     },
@@ -37,7 +5,7 @@
       "title": "Paper Kingdoms",
       "genre": "Drama",
       "year": 2018,
-      "poster": "movie-posters/paper-kingdoms.jpg",
+      "poster": "movie posters/paper-kingdoms.jpg",
       "description": "An origami artist builds a hidden world that begins to blur with her real life.",
       "cast": [
         "Yuki Tan",
@@ -48,7 +16,7 @@
       "title": "Frostline",
       "genre": "Horror",
       "year": 2020,
-      "poster": "movie-posters/frostline.jpg",
+      "poster": "movie posters/frostline.jpg",
       "description": "A research crew at a polar station uncovers something frozen that should have stayed asleep.",
       "cast": [
         "Dana Frost",
@@ -59,7 +27,7 @@
       "title": "Echoes of Tomorrow",
       "genre": "Sci-Fi",
       "year": 2023,
-      "poster": "movie-posters/echoes-of-tomorrow.jpg",
+      "poster": "movie posters/echoes-of-tomorrow.jpg",
       "description": "A physicist receives radio messages from her own future self.",
       "cast": [
         "Amara Vint",
@@ -70,7 +38,7 @@
       "title": "The Quiet Mile",
       "genre": "Drama",
       "year": 2017,
-      "poster": "movie-posters/the-quiet-mile.jpg",
+      "poster": "movie posters/the-quiet-mile.jpg",
       "description": "A small-town runner trains for a race that could change her family's fortunes.",
       "cast": [
         "Ruth Kelly",
@@ -81,7 +49,7 @@
       "title": "Static Bloom",
       "genre": "Horror",
       "year": 2021,
-      "poster": "movie-posters/static-bloom.jpg",
+      "poster": "movie posters/static-bloom.jpg",
       "description": "A vintage TV set starts broadcasting the disappearances before they happen.",
       "cast": [
         "Nina Vasquez",
@@ -92,7 +60,7 @@
       "title": "Grand Central Heist",
       "genre": "Action",
       "year": 2016,
-      "poster": "movie-posters/grand-central-heist.jpg",
+      "poster": "movie posters/grand-central-heist.jpg",
       "description": "A crew of thieves plans the impossible robbery of a moving train.",
       "cast": [
         "Marco Ruiz",
@@ -103,7 +71,7 @@
       "title": "Laugh Track",
       "genre": "Comedy",
       "year": 2022,
-      "poster": "movie-posters/laugh-track.jpg",
+      "poster": "movie posters/laugh-track.jpg",
       "description": "A washed-up sitcom writer is forced to relive the pilot episode on a loop.",
       "cast": [
         "Benny Fox",
@@ -114,7 +82,7 @@
       "title": "Orbital",
       "genre": "Sci-Fi",
       "year": 2019,
-      "poster": "movie-posters/orbital.jpg",
+      "poster": "movie posters/orbital.jpg",
       "description": "The last technician on a decommissioned space station befriends its failing AI.",
       "cast": [
         "Jonah Steele",
@@ -125,7 +93,7 @@
       "title": "Deep Roots",
       "genre": "Drama",
       "year": 2020,
-      "poster": "movie-posters/deep-roots.jpg",
+      "poster": "movie posters/deep-roots.jpg",
       "description": "Three siblings return to their grandmother's farm and unearth a buried secret.",
       "cast": [
         "Hattie Moore",
@@ -136,7 +104,7 @@
       "title": "Cold Open",
       "genre": "Comedy",
       "year": 2023,
-      "poster": "movie-posters/cold-open.jpg",
+      "poster": "movie posters/cold-open.jpg",
       "description": "A nervous stand-up comedian accidentally becomes a national sensation overnight.",
       "cast": [
         "Priya Shah",
@@ -147,7 +115,7 @@
       "title": "Hollow Tide",
       "genre": "Horror",
       "year": 2018,
-      "poster": "movie-posters/hollow-tide.jpg",
+      "poster": "movie posters/hollow-tide.jpg",
       "description": "A seaside town's fog rolls in earlier every night — and takes someone each time.",
       "cast": [
         "Elsa Marsh",
@@ -158,7 +126,7 @@
       "title": "Cinder & Ash",
       "genre": "Action",
       "year": 2021,
-      "poster": "movie-posters/cinder-and-ash.jpg",
+      "poster": "movie posters/cinder-and-ash.jpg",
       "description": "A firefighter and an arson investigator chase a serial blaze across the city.",
       "cast": [
         "Tara Vance",
