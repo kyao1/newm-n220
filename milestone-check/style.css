@@ -1,18 +1,24 @@
+/* Main colors for ZENO */
+:root {
+  --green: #1ce783;
+  --orange: #ff9f43;
+  --dark-background: #0b0e10;
+}
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  color: #f6f7f7;
-  background-color: #0b0e10;
+  color: white;
+  background-color: var(--dark-background);
 }
 body.modal-open { overflow: hidden; }
 [hidden] { display: none !important; }
 a { color: inherit; }
 button { font: inherit; cursor: pointer; }
 a:focus-visible, button:focus-visible {
-  outline: 3px solid #ff9f43;
+  outline: 3px solid var(--orange);
   outline-offset: 3px;
 }
 .container { width: 92%; max-width: 1180px; margin: auto; }
@@ -33,10 +39,10 @@ a:focus-visible, button:focus-visible {
   text-decoration: none;
   letter-spacing: 1px;
 }
-.logo span { color: #ff9f43; }
+.logo span { color: var(--orange); }
 .main-nav { display: flex; gap: 25px; }
 .main-nav a { color: #dae4e0; text-decoration: none; font-size: 14px; }
-.main-nav a:hover { color: #1ce783; }
+.main-nav a:hover { color: var(--green); }
 .header-label {
   margin-left: auto;
   color: #8ca99e;
@@ -69,7 +75,7 @@ a:focus-visible, button:focus-visible {
 }
 .hero-copy { max-width: 610px; }
 .eyebrow, .overline {
-  color: #ff9f43;
+  color: var(--orange);
   font-size: 12px;
   font-weight: bold;
   letter-spacing: 1.5px;
@@ -82,7 +88,7 @@ a:focus-visible, button:focus-visible {
 .hero-description {
   font-size: 17px;
   line-height: 1.6;
-  color: #d4dfdc;
+  color: lightgray;
   max-width: 540px;
 }
 .hero-actions { display: flex; gap: 12px; margin: 25px 0 18px; flex-wrap: wrap; }
@@ -95,16 +101,16 @@ a:focus-visible, button:focus-visible {
   text-decoration: none;
   display: inline-block;
 }
-.button-primary { background-color: #1ce783; border-color: #1ce783; color: #0b1510; }
+.button-primary { background-color: var(--green); border-color: var(--green); color: black; }
 .button-primary:hover { background-color: #63f4ac; }
 .button-outline { color: white; background-color: rgba(20,35,32,.7); }
-.button-outline:hover { border-color: #ff9f43; }
+.button-outline:hover { border-color: var(--orange); }
 .hero-facts { font-size: 12px; color: #a7bbb2; letter-spacing: 1px; }
 
 .featured-section { padding-top: 38px; padding-bottom: 45px; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
 .section-heading h2 { margin: 6px 0 18px; font-size: 28px; }
-.section-heading h2 span { color: #1ce783; }
+.section-heading h2 span { color: var(--green); }
 .overline { margin: 0; }
 .spotlight-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
 
@@ -121,7 +127,7 @@ a:focus-visible, button:focus-visible {
   text-align: left;
   overflow: hidden;
 }
-.poster-button:hover { border-color: #ff9f43; }
+.poster-button:hover { border-color: var(--orange); }
 .poster-button img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
 .poster-overlay {
   display: block;
@@ -146,7 +152,7 @@ a:focus-visible, button:focus-visible {
   display: inline-block;
   width: 4px;
   height: 17px;
-  background-color: #ff9f43;
+  background-color: var(--orange);
   margin-right: 10px;
   vertical-align: -2px;
 }
@@ -172,9 +178,9 @@ a:focus-visible, button:focus-visible {
   max-height: 90vh;
   overflow-y: auto;
   background-color: #1b2726;
-  border: 1px solid #ff9f43;
+  border: 1px solid var(--orange);
   border-radius: 10px;
-  color: #f6f7f7;
+  color: white;
 }
 .modal-close {
   position: absolute;
@@ -185,8 +191,8 @@ a:focus-visible, button:focus-visible {
   border-radius: 50%;
   height: 40px;
   width: 40px;
-  background: #1ce783;
-  color: #072115;
+  background: var(--green);
+  color: black;
   font-size: 27px;
   font-weight: bold;
 }
@@ -199,7 +205,7 @@ a:focus-visible, button:focus-visible {
 .modal-poster { width: 175px; max-width: 34%; border-radius: 5px; }
 .modal-text { flex: 1; min-width: 0; padding-top: 24px; }
 .modal-text h2 { font-size: 31px; margin: 0 45px 13px 0; }
-.modal-facts { color: #1ce783; font-weight: bold; margin-bottom: 17px; }
+.modal-facts { color: var(--green); font-weight: bold; margin-bottom: 17px; }
 .modal-description { line-height: 1.6; color: #e1e7e4; }
 .modal-cast { color: #afc0b7; line-height: 1.5; font-size: 14px; }
 
