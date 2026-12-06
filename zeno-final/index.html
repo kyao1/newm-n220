@@ -1,1 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0e10">
+  <meta name="description" content="Browse and save movies on ZENO.">
+  <title>ZENO | Movie Collection</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="ZENO home">ZE<span>NO</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#myListSection" id="navMyList" hidden>My List</a>
+        <a href="#browse">Explore</a>
+      </nav>
+      <span class="header-label">MOVIE COLLECTION</span>
+    </div>
+  </header>
 
+  <main>
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-photo"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">FEATURED MOVIE</p>
+          <h1 id="heroTitle">Welcome to ZENO</h1>
+          <p class="hero-description" id="heroDescription">Explore movies and discover something new.</p>
+          <div class="hero-actions">
+            <button type="button" class="button button-primary" id="featuredInfoBtn">More Info</button>
+            <a class="button button-outline" href="#browse">Explore Movies</a>
+          </div>
+          <p class="hero-facts" id="heroFacts">Browse the movie collection</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container my-list-section" id="myListSection" aria-labelledby="myListTitle" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="overline">SAVED FOR LATER</p>
+          <h2 id="myListTitle">My <span>List</span></h2>
+        </div>
+      </div>
+      <div id="myListRow" class="genre-row"></div>
+    </section>
+
+    <section class="container featured-section" aria-labelledby="featuredTitle">
+      <div class="section-heading">
+        <div>
+          <p class="overline">PICKS FROM THE COLLECTION</p>
+          <h2 id="featuredTitle">Featured <span>Movies</span></h2>
+        </div>
+      </div>
+      <div id="spotlightGrid" class="spotlight-grid"></div>
+    </section>
+
+    <section class="browse-section" id="browse" aria-labelledby="browseTitle">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="overline">EXPLORE BY GENRE</p>
+            <h2 id="browseTitle">Browse <span>Movies</span></h2>
+          </div>
+          <span class="movie-count" id="movieCount"></span>
+        </div>
+        <p class="browse-subtitle">Search by title or choose a genre. Click a poster for details.</p>
+
+        <div class="browse-controls">
+          <div class="control-group">
+            <label for="searchInput">Search movies</label>
+            <input type="search" id="searchInput" placeholder="Search movie titles..." disabled>
+          </div>
+          <div class="control-group">
+            <label for="genreSelect">Genre</label>
+            <select id="genreSelect" disabled>
+              <option value="all">All Genres</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="loadingMessage" role="status">Loading movies...</p>
+        <p id="resultsText" class="results-text" aria-live="polite"></p>
+        <div id="movieGrid" class="genre-rows"></div>
+        <div id="emptyState" class="empty-state" hidden>
+          <p>No movies found. Try another search or genre.</p>
+          <button type="button" id="resetFiltersBtn" class="button button-outline">Clear Filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="movieModal" aria-hidden="true" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close movie details">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+</body>
+</html>
